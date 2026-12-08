@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key>
+  <string>Jirush</string>
+  <key>CFBundleIdentifier</key>
+  <string>dev.jirush.desktop</string>
+  <key>CFBundleExecutable</key>
+  <string>jirush</string>
+  <key>CFBundleIconFile</key>
+  <string>AppIcon</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLName</key>
+      <string>dev.jirush.desktop.auth</string>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>jirush</string>
+      </array>
+    </dict>
+  </array>
+</dict>
+</plist>
